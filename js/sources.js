@@ -2,28 +2,31 @@
 
 import { escapeHtml, formatText, isFilled } from './text.js';
 
-// All precise links available for a note: the highlighted passage online and the PDF page.
-// A note can name its own web page (htmlUrl), e.g. an abstract page when the full text is only a PDF.
+// The PDF.js viewer on this site, and the studies whose PDF is saved as papers/<study id>.pdf
+const PDF_VIEWER = 'pdfjs/web/viewer.html';
+const HOSTED_PDFS = ['gu2014', 'fern2013', 'lep2008'];
+
+// One "Open the source" button per note. For a hosted PDF it opens your copy at the
+// note's page and highlights the words in textFragment (or the quote, if that is empty).
+// A study whose PDF is not hosted yet opens the journal's PDF at that page instead.
 export function linksToSource(study, note) {
-  const links = [];
-  const webPage = isFilled(note.htmlUrl) ? note.htmlUrl : study.htmlUrl;
+  const label = 'Open the source';
 
-  if (isFilled(note.url)) links.push({ href: note.url, label: 'Open the source' });
+  if (isFilled(note.url)) return [{ href: note.url, label }];
 
-  if (isFilled(note.textFragment) && isFilled(webPage)) {
-    const words = encodeURIComponent(note.textFragment.trim()).replace(/-/g, '%2D');
-    links.push({ href: `${webPage}#:~:text=${words}`, label: 'Highlight it online' });
+  const words = (note.textFragment || note.quote || '').trim();
+  if (HOSTED_PDFS.includes(study.id) && isFilled(words)) {
+    const search = encodeURIComponent(words);
+    const href = `${PDF_VIEWER}?file=../../papers/${study.id}.pdf#page=${note.pdfPage}&search=${search}&phrase=true`;
+    return [{ href, label }];
   }
 
-  if (isFilled(note.pdfPage) && isFilled(study.pdfUrl)) {
-    links.push({ href: `${study.pdfUrl}#page=${note.pdfPage}`, label: `Open PDF page ${note.pdfPage}` });
+  if (isFilled(study.pdfUrl) && isFilled(note.pdfPage)) {
+    return [{ href: `${study.pdfUrl}#page=${note.pdfPage}`, label }];
   }
 
-  if (links.length === 0) {
-    const href = [study.htmlUrl, study.pdfUrl].find(isFilled) || `https://doi.org/${study.doi}`;
-    links.push({ href, label: 'Open the paper' });
-  }
-  return links;
+  const href = [study.htmlUrl, study.pdfUrl].find(isFilled) || `https://doi.org/${study.doi}`;
+  return [{ href, label }];
 }
 
 // "Results, page 405" from a note's section and printed page.
