@@ -8,6 +8,7 @@
     "section and page: where the passage is; page is the printed page number.",
     "figure and table: for example 'Fig. 2' or 'Table 1'. Leave them empty if not needed.",
     "pdfPage: the page number inside the PDF file. The link then opens the PDF at that page.",
+    "pdfFile: the study's PDF on this site, for example papers/gu2014.pdf. The Open the source buttons open it and highlight the textFragment.",
     "textFragment: a few exact words from the PDF page (pdfPage) that appear only once in the paper. The Open the source button opens your copy of the PDF at that page and highlights them. Use plain words without quote marks.",
     "url: a link of your own for this note. It replaces the Open the source link.",
     "Fields starting with _ are notes for you and are not shown."
@@ -82,6 +83,7 @@
       "doi": "10.1051/kmae/2014018",
       "htmlUrl": "",
       "pdfUrl": "https://www.kmae-journal.org/articles/kmae/pdf/2014/03/kmae140013.pdf",
+      "pdfFile": "papers/gu2014.pdf",
       "notes": {
         "H": [
           {
@@ -298,6 +300,7 @@
       "doi": "10.1590/S2179-975X2013000200011",
       "htmlUrl": "https://www.scielo.br/j/alb/a/cpnCKgfRLnH64yQn6MVHvGm/?lang=en",
       "pdfUrl": "https://app.periodikos.com.br/article/10.1590/S2179-975X2013000200011/pdf/alb-25-2-202.pdf",
+      "pdfFile": "papers/fern2013.pdf",
       "notes": {
         "H": [
           {
@@ -502,6 +505,7 @@
       "doi": "10.1371/journal.pbio.0060028",
       "htmlUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060028",
       "pdfUrl": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.0060028&type=printable",
+      "pdfFile": "papers/lep2008.pdf",
       "notes": {
         "H": [
           {
