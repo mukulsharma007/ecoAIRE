@@ -2,22 +2,21 @@
 
 import { escapeHtml, formatText, isFilled } from './text.js';
 
-// The PDF.js viewer on this site, and the studies whose PDF is saved as papers/<study id>.pdf
+// The PDF.js viewer on this site. Each study's PDF is given by "pdfFile" in data/studies.json.
 const PDF_VIEWER = 'pdfjs/web/viewer.html';
-const HOSTED_PDFS = ['gu2014', 'fern2013', 'lep2008'];
 
-// One "Open the source" button per note. For a hosted PDF it opens your copy at the
-// note's page and highlights the words in textFragment (or the quote, if that is empty).
-// A study whose PDF is not hosted yet opens the journal's PDF at that page instead.
+// One "Open the source" button per note. It opens the study's PDF on this site (pdfFile)
+// at the note's page and highlights the words in textFragment (or the quote, if that is empty).
+// A study without a pdfFile opens the journal's PDF at that page instead.
 export function linksToSource(study, note) {
   const label = 'Open the source';
 
   if (isFilled(note.url)) return [{ href: note.url, label }];
 
   const words = (note.textFragment || note.quote || '').trim();
-  if (HOSTED_PDFS.includes(study.id) && isFilled(words)) {
+  if (isFilled(study.pdfFile) && isFilled(words)) {
     const search = encodeURIComponent(words);
-    const href = `${PDF_VIEWER}?file=../../papers/${study.id}.pdf#page=${note.pdfPage}&search=${search}&phrase=true`;
+    const href = `${PDF_VIEWER}?file=../../${study.pdfFile}#page=${note.pdfPage}&search=${search}&phrase=true`;
     return [{ href, label }];
   }
 
