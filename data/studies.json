@@ -1,0 +1,765 @@
+{
+  "_howToEdit": [
+    "This file holds everything taken from the three papers. It is JSON: keep the double quotes, put commas between items and no comma after the last item. Use ‘ ’ or “ ” inside a text instead of straight double quotes.",
+    "Every TODO is highlighted on the page and counted at the top.",
+    "All three studies are filled in from the full papers. Every quote was checked against the text of the cited PDF page with scripts/check_quotes.py.",
+    "compare: the short texts shown in the comparison grid. Keep them under ten words.",
+    "notes: the details behind each box, with a quote and where it is in the paper.",
+    "section and page: where the passage is; page is the printed page number.",
+    "figure and table: for example 'Fig. 2' or 'Table 1'. Leave them empty if not needed.",
+    "pdfPage: the page number inside the PDF file. The link then opens the PDF at that page.",
+    "textFragment: a few exact words from the online full text (htmlUrl). The link then highlights that passage.",
+    "htmlUrl inside a note: another web page for that note's highlight link, for example an abstract page when the full text is only a PDF.",
+    "url: a link of your own for this note. It replaces the automatic link.",
+    "Fields starting with _ are notes for you and are not shown."
+  ],
+  "meta": {
+    "author": "Mukul Sharma",
+    "repoUrl": "TODO: https://github.com/<username>/<repo-name>"
+  },
+  "hypothesis": {
+    "name": "Biotic resistance hypothesis",
+    "definition": "An ecosystem with high biodiversity is more resistant against non-native species than an ecosystem with lower biodiversity.",
+    "networkUrl": "https://v2020.hi-knowledge.org/invasion-biology/",
+    "sheetUrl": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx"
+  },
+  "scaleLevels": [
+    {
+      "label": "Tank",
+      "icon": "tank"
+    },
+    {
+      "label": "Site",
+      "icon": "site"
+    },
+    {
+      "label": "Stream",
+      "icon": "stream"
+    },
+    {
+      "label": "River basin",
+      "icon": "basin"
+    },
+    {
+      "label": "World",
+      "icon": "globe"
+    }
+  ],
+  "studies": [
+    {
+      "id": "gu2014",
+      "name": "Gu et al. 2014",
+      "short": "Gu",
+      "icon": "fish",
+      "answer": "yes",
+      "finding": "More fish species, less tilapia",
+      "facts": {
+        "studied": "Fish",
+        "invader": "Nile tilapia",
+        "where": "5 river sites and 21 tanks, South China",
+        "how": "Fishery surveys and a tank experiment"
+      },
+      "scaleRange": [
+        0,
+        1
+      ],
+      "compare": {
+        "question": "Do more species hold back tilapia already living there?",
+        "method": "Tank experiment plus 16 fishery surveys",
+        "diversity": "Fish species in the catch; 1–5 species per tank",
+        "invasion": "Tilapia’s share of the catch; tilapia growth in tanks",
+        "place": "150 L tanks and 5 river sites, South China",
+        "finding": "More species, less tilapia, in tanks and rivers"
+      },
+      "opinions": {
+        "experts": "Supported",
+        "authors": "Supports it: biodiversity is “an important defense against the invasion of Nile tilapia” (Abstract, p. 1).",
+        "mine": "TODO: your reading – supports, contradicts or neutral, and why"
+      },
+      "excel": {
+        "row": 71,
+        "coding": "Number of native species; biomass of exotic species; experimental, in the lab and the field"
+      },
+      "citation": "Gu, D.E., Luo, D., Xu, M., Ma, G.M., Mu, X.D., Luo, J.R. & Hu, Y.C. (2014). Species diversity defends against the invasion of Nile tilapia (Oreochromis niloticus). Knowledge and Management of Aquatic Ecosystems, 414, 07.",
+      "doi": "10.1051/kmae/2014018",
+      "htmlUrl": "",
+      "pdfUrl": "https://www.kmae-journal.org/articles/kmae/pdf/2014/03/kmae140013.pdf",
+      "notes": {
+        "H": [
+          {
+            "label": "How the paper states the hypothesis",
+            "text": "More diverse communities should resist exotic species better. The authors add that the effect depends on spatial scale and on the organism.",
+            "quote": "Theory predicts that communities that are more diverse should be more resistant to exotic species",
+            "section": "Abstract",
+            "page": "1",
+            "figure": "",
+            "table": "",
+            "pdfPage": "1",
+            "textFragment": "Theory predicts that communities that are more diverse",
+            "url": "",
+            "htmlUrl": "https://www.kmae-journal.org/articles/kmae/abs/2014/03/kmae140013/kmae140013.html"
+          },
+          {
+            "label": "A wider meaning of resistance",
+            "text": "Biotic resistance is usually about keeping invaders from establishing. Gu et al. widen it to how much an invader that is already there weighs and grows.",
+            "quote": "exploring whether differences in native diversity influence the invader’s biomass and growth will also test the theory of biotic resistance",
+            "section": "Introduction",
+            "page": "2",
+            "figure": "",
+            "table": "",
+            "pdfPage": "2",
+            "textFragment": "",
+            "url": ""
+          },
+          {
+            "label": "Which stage of invasion",
+            "text": "Only tilapia populations that are already established. The paper sets aside both establishment and the tilapia’s own impact on native fish.",
+            "quote": "how native communities affect Nile tilapia populations that have been established, rather than how they influence tilapia’s establishment",
+            "section": "Introduction",
+            "page": "3",
+            "figure": "",
+            "table": "",
+            "pdfPage": "3",
+            "textFragment": "",
+            "url": ""
+          }
+        ],
+        "O": [
+          {
+            "label": "Biodiversity measured as",
+            "text": "Field: the number of fish species in the catch, per survey and per site. The Methods do not say whether non-native species were left out, while the abstract speaks of native species richness. Tanks: 1 to 5 species, tilapia alone or with up to four native carps.",
+            "quote": "Fishes were then identified and the number of species quantified.",
+            "section": "Methods: Experiment 1",
+            "page": "4",
+            "figure": "",
+            "table": "",
+            "pdfPage": "4",
+            "textFragment": "",
+            "url": ""
+          },
+          {
+            "label": "Invasion measured as",
+            "text": "Field: tilapia weight as a share of the whole catch (log-transformed) and the total tilapia weight. Hybrids with other tilapia species were counted as Nile tilapia. Tanks: relative growth of tilapia over two weeks, (final − initial) / initial weight.",
+            "quote": "The weight ratio and the total weight of Nile tilapia were used as a proxy of Nile tilapia biomass.",
+            "section": "Methods: Experiments 1 and 2",
+            "page": "4",
+            "figure": "",
+            "table": "",
+            "pdfPage": "4",
+            "textFragment": "",
+            "url": ""
+          },
+          {
+            "label": "Design and statistics",
+            "text": "Two parts. Field: 16 surveys at 5 sites from August 2011 to October 2013, analysed with linear regressions. Tanks: 21 outdoor units of 150 L with 20 juvenile fish each, seven species mixes at five richness levels, each mix replicated three times, analysed with one-way ANOVA and regression (SPSS 16).",
+            "quote": "Seven mesocosms (450 L) were used in this experiment, each of which contained three small ecological systems (150 L).",
+            "section": "Methods: Experiment 2",
+            "page": "4",
+            "figure": "",
+            "table": "",
+            "pdfPage": "4",
+            "textFragment": "",
+            "url": ""
+          }
+        ],
+        "C": [
+          {
+            "label": "Place and species",
+            "text": "Five fishing sites on the Pearl River (Xijiang, Beijiang and Dongjiang) and in the Jianjiang River basin, Guangdong, South China. The tanks used four native carps that were common at all field sites: mud carp, crucian carp, grass carp and common carp.",
+            "quote": "our survey was carried out at five sites along the Pearl River and Jianjiang River",
+            "section": "Methods: Experiment 1",
+            "page": "3",
+            "figure": "Figure 1, map of the sites (p. 3)",
+            "table": "",
+            "pdfPage": "3",
+            "textFragment": "",
+            "url": ""
+          },
+          {
+            "label": "Scale",
+            "text": "Two scales in one paper: 150 L tanks for two weeks, and river fisheries sampled three or four times per site over two years. The authors call the field part a large spatial scale.",
+            "quote": "we used experiments in mesocosms on small spatial scales and field surveys on large spatial scales",
+            "section": "Discussion",
+            "page": "9",
+            "figure": "",
+            "table": "",
+            "pdfPage": "9",
+            "textFragment": "",
+            "url": ""
+          },
+          {
+            "label": "Other factors",
+            "text": "Nothing else was measured at the sites. The authors argue that salinity cannot matter because all sites are freshwater, and that temperature is unlikely to limit tilapia. Propagule pressure, such as escapes from fish farms, was not measured.",
+            "quote": "all sampling points in this study were from freshwater ecosystems, so salinity should not affect the results of this study",
+            "section": "Discussion",
+            "page": "8",
+            "figure": "",
+            "table": "",
+            "pdfPage": "8",
+            "textFragment": "",
+            "url": ""
+          }
+        ],
+        "E": [
+          {
+            "label": "Main result: rivers",
+            "text": "Tilapia’s share of the catch fell as the number of species rose, across the 5 sites (R² = 0.988, Figure 3) and across all 16 surveys (R² = 0.798, Figure 4). Total tilapia weight fell too (R² = 0.458, Figure 5).",
+            "quote": "The weight ratio of Nile tilapia in each survey was significantly and negatively related to the number of species",
+            "section": "Results: Experiment 1",
+            "page": "6",
+            "figure": "Figures 3–5 (pp. 6–7)",
+            "table": "",
+            "pdfPage": "6",
+            "textFragment": "",
+            "url": ""
+          },
+          {
+            "label": "Main result: tanks",
+            "text": "Tilapia grew less the more species shared its tank: relative growth 1.98 alone, then 1.02, 0.89, 0.64 and 0.38 with two to five species (F(4,16) = 25.56, p < 0.001; regression R² = 0.673).",
+            "quote": "Species richness had significant negative effects on the growth of Nile tilapia",
+            "section": "Results: Experiment 2",
+            "page": "6",
+            "figure": "Figure 6 (p. 8)",
+            "table": "",
+            "pdfPage": "6",
+            "textFragment": "",
+            "url": ""
+          },
+          {
+            "label": "Authors’ conclusion",
+            "text": "Native diversity reduced both tilapia biomass and growth, so the results support biotic resistance. The authors warn that losing species may weaken this defence and call for protecting diversity.",
+            "quote": "Our results support the “biotic resistance” hypothesis because the biomass of Nile tilapia was reduced by the diversity of native species.",
+            "section": "Discussion",
+            "page": "9",
+            "figure": "",
+            "table": "",
+            "pdfPage": "9",
+            "textFragment": "",
+            "url": ""
+          },
+          {
+            "label": "Numbers that do not match",
+            "text": "The Results list the sites’ species numbers as Meihua 59 down to Zhaoqing 25. Matching each site’s tilapia share (Figure 2) to the points in Figure 3 gives the reverse: Meihua about 25, Zhaoqing about 59. Only the figure’s order gives the negative trend the paper reports; the text’s order would give a positive one.",
+            "quote": "Fish species numbers in Meihua, Huazhou, Shaoguan, Huizhou and Zhaoqing were 59, 51, 48, 32 and 25, respectively",
+            "section": "Results: Experiment 1",
+            "page": "6",
+            "figure": "Figure 2 (p. 5) and Figure 3 (p. 6)",
+            "table": "",
+            "pdfPage": "6",
+            "textFragment": "",
+            "url": ""
+          },
+          {
+            "label": "Caveats and limitations",
+            "text": "The paper names no limitations and only states that its data are adequate. The river data are correlational, so tilapia could also be pushing native species out, a direction the authors set aside (p. 3). Total catch varied about eightfold between sites (Figure 2), which affects both the tilapia share and how many species turn up. In the tanks, levels 3 to 5 had one species mix each, so richness and the particular carps added are mixed up.",
+            "quote": "these data are useful for explaining the relationship between species richness and Nile tilapia biomass",
+            "section": "Discussion",
+            "page": "9",
+            "figure": "",
+            "table": "",
+            "pdfPage": "9",
+            "textFragment": "",
+            "url": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fernandes2013",
+      "name": "Fernandes et al. 2013",
+      "short": "Fernandes",
+      "icon": "plant",
+      "answer": "unsure",
+      "finding": "Fewer native plants where the grass took over",
+      "facts": {
+        "studied": "Water plants",
+        "invader": "Signal grass",
+        "where": "8 streams in Paraná, Brazil",
+        "how": "Compared patches with and without the grass"
+      },
+      "scaleRange": [
+        1,
+        2
+      ],
+      "compare": {
+        "question": "Is the invasive grass linked to fewer native plants?",
+        "method": "Compared 8 grass-dominated and 8 other patches",
+        "diversity": "Number of native taxa, Shannon index, plant weight",
+        "invasion": "Does the grass dominate the patch?",
+        "place": "Small patches (2–20 m²) in 8 Brazilian streams",
+        "finding": "No native plants in 7 of 8 grass patches"
+      },
+      "opinions": {
+        "experts": "Undecided",
+        "authors": "Leans towards invader impact: the grass’s high biomass is the main suspect, but “biotic resistance by native communities could also be an explanation” (p. 207).",
+        "mine": "TODO: your reading – supports, contradicts or neutral, and why"
+      },
+      "excel": {
+        "row": 63,
+        "coding": "Shannon index; biomass of exotic species; observational, in the field"
+      },
+      "citation": "Fernandes, L.F.G., Teixeira, M.C. & Thomaz, S.M. (2013). Diversity and biomass of native macrophytes are negatively related to dominance of an invasive Poaceae in Brazilian sub-tropical streams. Acta Limnologica Brasiliensia, 25(2), 202–209.",
+      "doi": "10.1590/S2179-975X2013000200011",
+      "htmlUrl": "https://www.scielo.br/j/alb/a/cpnCKgfRLnH64yQn6MVHvGm/?lang=en",
+      "pdfUrl": "https://app.periodikos.com.br/article/10.1590/S2179-975X2013000200011/pdf/alb-25-2-202.pdf",
+      "notes": {
+        "H": [
+          {
+            "label": "How the paper states the hypothesis",
+            "text": "The authors expect the invasive grass to go together with less successful native plants. They frame it as the invader’s impact, not as biotic resistance.",
+            "quote": "hypothesized that its establishment is negatively associated with the success of native aquatic macrophytes",
+            "section": "1. Introduction",
+            "page": "203",
+            "figure": "",
+            "table": "",
+            "pdfPage": "2",
+            "textFragment": "hypothesized that its establishment is negatively associated",
+            "url": ""
+          },
+          {
+            "label": "Prediction",
+            "text": "Patches dominated by the grass should have fewer taxa, lower Shannon diversity and less native plant biomass.",
+            "quote": "We predict that stands dominated by the invader have lower taxa richness, lower taxa Shannon diversity, and lower native plant biomass",
+            "section": "1. Introduction",
+            "page": "203",
+            "figure": "",
+            "table": "",
+            "pdfPage": "2",
+            "textFragment": "We predict that stands dominated by the invader",
+            "url": ""
+          },
+          {
+            "label": "Where biotic resistance comes in",
+            "text": "Biotic resistance appears only in the Discussion, as the second of two possible explanations for the pattern.",
+            "quote": "the invasive species reached lower success in patches where native plants were well developed (“Biotic Resistance” hypothesis)",
+            "section": "4. Discussion",
+            "page": "206",
+            "figure": "",
+            "table": "",
+            "pdfPage": "5",
+            "textFragment": "the invasive species reached lower success in patches where native plants were well developed",
+            "url": ""
+          }
+        ],
+        "O": [
+          {
+            "label": "Biodiversity measured as",
+            "text": "Native taxa richness and Shannon diversity, from a 1 × 1 m square split into 25 small squares (the share of small squares each taxon covered), plus native biomass from a 0.25 × 0.25 m square, dried and weighed.",
+            "quote": "We recorded the species and their relative abundance within a 1 × 1 m square, divided into 25 equal smaller squares",
+            "section": "2. Methods",
+            "page": "203",
+            "figure": "",
+            "table": "",
+            "pdfPage": "2",
+            "textFragment": "We recorded the species and their relative abundance",
+            "url": ""
+          },
+          {
+            "label": "Invasion measured as",
+            "text": "Whether Urochloa arrecta dominated a patch: 8 dominated and 8 non-dominated patches. The paper gives no numeric threshold for ‘dominated’.",
+            "quote": "In total 16 patches, which varied in size from approximately 2 to 20 m², were surveyed, eight dominated and eight not dominated.",
+            "section": "2. Methods",
+            "page": "203",
+            "figure": "",
+            "table": "",
+            "pdfPage": "2",
+            "textFragment": "eight dominated and eight not dominated",
+            "url": ""
+          },
+          {
+            "label": "Design and statistics",
+            "text": "A paired comparison in each stream. Species accumulation curves (EstimateS) checked the sampling effort, and paired t-tests compared richness and biomass (STATISTICA 8).",
+            "quote": "we used paired t-tests with dominance or non-dominance of U. arrecta as the grouping factor for taxa richness and biomass",
+            "section": "2. Methods",
+            "page": "205",
+            "figure": "",
+            "table": "",
+            "pdfPage": "4",
+            "textFragment": "we used paired t-tests with dominance or non-dominance",
+            "url": ""
+          }
+        ],
+        "C": [
+          {
+            "label": "Place and species",
+            "text": "Eight streams in northwest Paraná State, Brazil, chosen from 20 visited because both patch types grew close together. 20 macrophyte taxa were recorded besides U. arrecta.",
+            "quote": "We found eight streams which shared both types of patches close to each other (Figure 1).",
+            "section": "2. Methods",
+            "page": "203",
+            "figure": "Figure 1, map of the streams (p. 204)",
+            "table": "Table 1, list of taxa (p. 205)",
+            "pdfPage": "2",
+            "textFragment": "We found eight streams which shared both types of patches",
+            "url": ""
+          },
+          {
+            "label": "Scale",
+            "text": "A small scale: patches of about 2–20 m², sampled with a 1 × 1 m square for species and a 0.25 × 0.25 m square for biomass. Only plant parts above the water surface were collected.",
+            "quote": "Only material that was above water surface was collected.",
+            "section": "2. Methods",
+            "page": "203",
+            "figure": "",
+            "table": "",
+            "pdfPage": "2",
+            "textFragment": "Only material that was above water surface was collected",
+            "url": ""
+          },
+          {
+            "label": "Other factors",
+            "text": "Shade from riparian forest may keep the grass out: streams with well-preserved riparian vegetation had little or no U. arrecta (data not shown). Propagule pressure was not measured.",
+            "quote": "we did not find dominance or sometimes not even occurrence of U. arrecta in those that had well preserved riparian vegetation (data not shown)",
+            "section": "4. Discussion",
+            "page": "207",
+            "figure": "",
+            "table": "",
+            "pdfPage": "6",
+            "textFragment": "in those that had well preserved riparian vegetation",
+            "url": ""
+          }
+        ],
+        "E": [
+          {
+            "label": "Main result: richness",
+            "text": "No native species in 7 of the 8 dominated patches; 3–5 native taxa in the non-dominated ones. Richness differed significantly (t = –7.87, DF = 7, p < 0.001).",
+            "quote": "The t-test showed significant differences in species richness between dominated and non-dominated stands",
+            "section": "3. Results",
+            "page": "205",
+            "figure": "Figure 3A (p. 206)",
+            "table": "",
+            "pdfPage": "4",
+            "textFragment": "The t-test showed significant differences in species richness",
+            "url": ""
+          },
+          {
+            "label": "Main result: biomass",
+            "text": "Total plant biomass was higher in dominated patches (449 ± 218 vs 113 ± 85 gDW/m², t = 3.98, p = 0.005) because the grass is so productive; native biomass alone was lower there (t = 3.36, p = 0.01).",
+            "quote": "The highest values were found in the mono-specific stands of U. arrecta, expressing its high productivity",
+            "section": "3. Results",
+            "page": "205",
+            "figure": "Figure 3B (p. 206)",
+            "table": "",
+            "pdfPage": "4",
+            "textFragment": "The highest values were found in the mono-specific stands",
+            "url": ""
+          },
+          {
+            "label": "Authors’ conclusion",
+            "text": "The hypothesis was not rejected. The authors see the grass’s high biomass as the most likely cause, but keep biotic resistance as a possible explanation.",
+            "quote": "Our results can be the outcome of impacts caused by U. arrecta in lotic ecosystems, mainly through its high biomass, although biotic resistance by native communities could also be an explanation.",
+            "section": "4. Discussion",
+            "page": "207",
+            "figure": "",
+            "table": "",
+            "pdfPage": "6",
+            "textFragment": "although biotic resistance by native communities could also be an explanation",
+            "url": ""
+          },
+          {
+            "label": "Caveats and limitations",
+            "text": "The observational ‘space-for-time’ design cannot tell impact from biotic resistance. Species curves in non-dominated patches did not level off, so their richness is underestimated, and some taxa could not be identified to species.",
+            "quote": "the use of this approach does not allow concluding whether an invasive species success causes negative impacts on native assemblages or is the result of lower biotic resistance",
+            "section": "4. Discussion",
+            "page": "206",
+            "figure": "",
+            "table": "",
+            "pdfPage": "5",
+            "textFragment": "does not allow concluding whether an invasive species success",
+            "url": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "leprieur2008",
+      "name": "Leprieur et al. 2008",
+      "short": "Leprieur",
+      "icon": "globe",
+      "answer": "no",
+      "finding": "Human activity mattered most",
+      "facts": {
+        "studied": "Fish",
+        "invader": "Many non-native fish",
+        "where": "1,055 river basins worldwide",
+        "how": "Global statistics"
+      },
+      "scaleRange": [
+        3,
+        4
+      ],
+      "compare": {
+        "question": "People, nature or diversity: what explains river invaders?",
+        "method": "Statistics on 597 river basins",
+        "diversity": "Number of native fish species per basin",
+        "invasion": "Number of established non-native fish species",
+        "place": "Rivers all over the world",
+        "finding": "Human activity matters most; no diversity effect"
+      },
+      "opinions": {
+        "experts": "Questioned",
+        "authors": "No support: their results “do not provide support for either the ‘biotic acceptance’ or the ‘biotic resistance’ hypothesis” (Abstract, p. 404).",
+        "mine": "TODO: your reading – supports, contradicts or neutral, and why"
+      },
+      "excel": {
+        "row": 95,
+        "coding": "Number of native species; number of exotic species; observational, in the field"
+      },
+      "citation": "Leprieur, F., Beauchard, O., Blanchet, S., Oberdorff, T. & Brosse, S. (2008). Fish invasions in the world’s river systems: when natural processes are blurred by human activities. PLoS Biology, 6(2), e28.",
+      "doi": "10.1371/journal.pbio.0060028",
+      "htmlUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060028",
+      "pdfUrl": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.0060028&type=printable",
+      "notes": {
+        "H": [
+          {
+            "label": "How the paper states the hypothesis",
+            "text": "Species-rich communities are more competitive and should block newcomers, so basins with more native fish species should have fewer non-native ones.",
+            "quote": "a negative relationship is expected between native and non-native species richness",
+            "section": "Introduction",
+            "page": "405",
+            "figure": "",
+            "table": "",
+            "pdfPage": "2",
+            "textFragment": "a negative relationship is expected between native and non-native species richness",
+            "url": ""
+          },
+          {
+            "label": "Three competing ideas",
+            "text": "Biotic resistance is tested side by side with ‘human activity’ (disturbance and propagule pressure) and ‘biotic acceptance’ (what is good for natives is good for non-natives).",
+            "quote": "Three major hypotheses, which are not necessarily mutually exclusive, have been proposed to explain invasion patterns",
+            "section": "Introduction",
+            "page": "404",
+            "figure": "",
+            "table": "",
+            "pdfPage": "1",
+            "textFragment": "have been proposed to explain invasion patterns",
+            "url": ""
+          },
+          {
+            "label": "Which stage of invasion",
+            "text": "Here resistance concerns the establishment and spread stages: whether non-native species manage to settle in a basin at all.",
+            "quote": "the “biotic resistance” and “biotic acceptance” hypotheses address only the establishment and spread stages",
+            "section": "Introduction",
+            "page": "404",
+            "figure": "",
+            "table": "",
+            "pdfPage": "1",
+            "textFragment": "hypotheses address only the establishment and spread stages",
+            "url": ""
+          }
+        ],
+        "O": [
+          {
+            "label": "Biodiversity measured as",
+            "text": "Number of native fish species per river basin. The same variable also enters the ‘biotic acceptance’ test, where the opposite sign is expected.",
+            "quote": "and (iii) the “biotic resistance hypothesis”: number of native fish species",
+            "section": "Materials and Methods: Databases",
+            "page": "408",
+            "figure": "",
+            "table": "",
+            "pdfPage": "5",
+            "textFragment": "",
+            "url": ""
+          },
+          {
+            "label": "Invasion measured as",
+            "text": "Number of established non-native fish species per basin: species that did not occur there historically and now have self-reproducing populations.",
+            "quote": "We considered as non-native a species (i) that did not historically occur in a given basin and (ii) that was successfully established, i.e., self-reproducing populations.",
+            "section": "Materials and Methods: Databases",
+            "page": "408",
+            "figure": "",
+            "table": "",
+            "pdfPage": "5",
+            "textFragment": "that did not historically occur in a given basin",
+            "url": ""
+          },
+          {
+            "label": "Design and statistics",
+            "text": "Hierarchical partitioning of Poisson GLMs (all 128 submodels of 7 variables) on the 597 basins with complete data. For biotic resistance: a Spearman correlation between native richness and the residuals of a model with the environmental and human variables.",
+            "quote": "we analysed the form and the significance of the relationship between the number of native species and the residuals from a GLM",
+            "section": "Materials and Methods: Modelling method",
+            "page": "409",
+            "figure": "",
+            "table": "",
+            "pdfPage": "6",
+            "textFragment": "relationship between the number of native species and the residuals",
+            "url": ""
+          }
+        ],
+        "C": [
+          {
+            "label": "Place and species",
+            "text": "Freshwater fishes of 1,055 river basins covering more than 80% of Earth’s surface: more than 40,000 occurrences of 9,968 species, compiled from over 400 sources.",
+            "quote": "more than 40,000 occurrences of 9,968 fish species",
+            "section": "Introduction",
+            "page": "405",
+            "figure": "Figure 1, world maps of fish invasions (p. 406)",
+            "table": "",
+            "pdfPage": "2",
+            "textFragment": "more than 40,000 occurrences of 9,968 fish species",
+            "url": ""
+          },
+          {
+            "label": "Scale",
+            "text": "The whole river basin is the unit. Rivers are cut off from each other by land or sea, so each basin works like a biogeographical island. The models used the 597 basins with complete data.",
+            "quote": "rivers are separated from one another by barriers insurmountable for freshwater fish",
+            "section": "Introduction",
+            "page": "405",
+            "figure": "",
+            "table": "",
+            "pdfPage": "2",
+            "textFragment": "rivers are separated from one another by barriers",
+            "url": ""
+          },
+          {
+            "label": "Other factors",
+            "text": "GDP, urban area and population density stand for propagule pressure and habitat disturbance; basin area, altitudinal range and net primary productivity stand for habitat and energy.",
+            "quote": "the human population density, percentage of urban area, and GDP were used as quantitative surrogates for propagule pressure and habitat disturbance",
+            "section": "Materials and Methods: Databases",
+            "page": "408",
+            "figure": "",
+            "table": "",
+            "pdfPage": "5",
+            "textFragment": "were used as quantitative surrogates for propagule pressure",
+            "url": ""
+          }
+        ],
+        "E": [
+          {
+            "label": "Main result: biotic resistance",
+            "text": "Once environment and human activity are accounted for, native richness shows no negative link with non-native richness (rs = –0.034, p = 0.400, n = 597).",
+            "quote": "The negative correlation between native and non-native richness, expected by the “biotic resistance” hypothesis, was not significant",
+            "section": "Results",
+            "page": "405",
+            "figure": "",
+            "table": "Table 1 (p. 407)",
+            "pdfPage": "2",
+            "textFragment": "The negative correlation between native and non-native richness",
+            "url": ""
+          },
+          {
+            "label": "What explains invasions",
+            "text": "Human factors together have the largest independent effect (over 70%), GDP alone 43%. Native species richness accounts for about 5%. The maps show six invasion hotspots.",
+            "quote": "The human factors had together the greatest independent effect on non-native species richness (70%, Table 2).",
+            "section": "Results",
+            "page": "405",
+            "figure": "Figure 1A, invasion hotspots (p. 406)",
+            "table": "Table 2 (p. 407)",
+            "pdfPage": "2",
+            "textFragment": "The human factors had together the greatest independent effect",
+            "url": ""
+          },
+          {
+            "label": "Authors’ conclusion",
+            "text": "Species-rich regional communities are not necessarily a barrier to newcomers, in line with other studies that find no biotic resistance at broad spatial scales.",
+            "quote": "regional species-rich communities are not necessarily a barrier against the establishment of non-native species",
+            "section": "Discussion",
+            "page": "406",
+            "figure": "",
+            "table": "",
+            "pdfPage": "3",
+            "textFragment": "regional species-rich communities are not necessarily a barrier",
+            "url": ""
+          },
+          {
+            "label": "Caveats and limitations",
+            "text": "Correlational, at the coarse scale of whole basins, with species lists compiled from the literature. A bootstrap check showed that differences in sampling effort between continents hardly mattered. A non-significant link is weaker evidence than a link in the opposite direction.",
+            "quote": "potential differences in sampling effort between continents hardly affected the results",
+            "section": "Results",
+            "page": "405",
+            "figure": "",
+            "table": "",
+            "pdfPage": "2",
+            "textFragment": "differences in sampling effort between continents hardly affected",
+            "url": ""
+          }
+        ]
+      }
+    }
+  ],
+  "differences": [
+    {
+      "id": "m1",
+      "type": "measurement",
+      "rows": [
+        "diversity"
+      ],
+      "studies": [
+        "gu2014",
+        "fernandes2013",
+        "leprieur2008"
+      ],
+      "title": "Diversity is counted in different ways",
+      "text": "Fish species in a catch or a tank (Gu), native plant taxa plus a Shannon index and plant weight (Fernandes), native fish species of a whole river basin (Leprieur): three rulers for ‘diversity’."
+    },
+    {
+      "id": "m2",
+      "type": "measurement",
+      "rows": [
+        "invasion"
+      ],
+      "studies": [
+        "gu2014",
+        "fernandes2013",
+        "leprieur2008"
+      ],
+      "title": "The invader’s success is measured differently",
+      "text": "Tilapia’s share of the catch and its growth in tanks (Gu), whether the grass dominates a patch (Fernandes), or how many non-native fish species have settled in a river basin (Leprieur)."
+    },
+    {
+      "id": "m3",
+      "type": "measurement",
+      "rows": [
+        "method"
+      ],
+      "studies": [
+        "gu2014",
+        "fernandes2013",
+        "leprieur2008"
+      ],
+      "title": "Experiment or observation",
+      "text": "Gu set the number of species on purpose in tanks and also surveyed rivers. Fernandes compared patches that differ naturally. Leprieur ran statistics on 597 river basins."
+    },
+    {
+      "id": "n1",
+      "type": "meaning",
+      "rows": [
+        "question",
+        "finding"
+      ],
+      "studies": [
+        "gu2014",
+        "fernandes2013"
+      ],
+      "title": "Cause or result?",
+      "text": "Gu reads the river pattern as diversity holding tilapia back; only its tank test, where species number was set on purpose, shows that direction. Fernandes finds a similar pattern but mainly blames the grass, and says its design cannot tell which came first."
+    },
+    {
+      "id": "n2",
+      "type": "meaning",
+      "rows": [
+        "question",
+        "invasion"
+      ],
+      "studies": [
+        "gu2014",
+        "leprieur2008"
+      ],
+      "title": "Grow less, or never move in?",
+      "text": "Gu studies tilapia that are already established and asks whether they weigh and grow less among many species. Leprieur asks whether non-native species manage to settle in a river basin at all."
+    },
+    {
+      "id": "n3",
+      "type": "meaning",
+      "rows": [
+        "place",
+        "finding"
+      ],
+      "studies": [
+        "gu2014",
+        "fernandes2013",
+        "leprieur2008"
+      ],
+      "title": "Small patch or whole river basin?",
+      "text": "In tanks and small patches, more species went with less invader (Gu, Fernandes). Across 597 river basins, human activity explained far more (Leprieur). Even ‘large scale’ differs: for Gu it means 5 river sites, for Leprieur the whole world."
+    }
+  ]
+}

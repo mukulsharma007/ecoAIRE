@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Do many species keep newcomers out? Three freshwater studies compared</title>
+  <meta name="description" content="A visual comparison of three freshwater studies that test the biotic resistance hypothesis, with links to the exact passages in each paper.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts from Bunny Fonts, an EU-based host that does not log visitors -->
+  <link rel="preconnect" href="https://fonts.bunny.net">
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fredoka:500,600|lexend:400,500">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sheet.css">
+
+  <script src="js/file-notice.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero__bar">
+        <p>EcoAIRE
+          <span style="margin:0 10px; font-weight:300; opacity:0.6;">|</span>
+        <em style="font-size:0.75em; font-weight:400; font-style:italic;">
+          Interactive Exploration of a Scientific Hypothesis in Freshwater Ecology
+        </em>
+        </p>
+        <p id="todo-count" class="todo-pill" hidden></p>
+      </div>
+
+      <div class="hero__inner">
+        <div>
+          <h1>Do many species keep newcomers out?</h1>
+          <p class="hero__lead">A crowded pond may leave no room for a new fish. Biologists call this idea biotic resistance. Three freshwater studies tested it.</p>
+          <div class="definition" id="definition-box" hidden>
+            <p id="definition"></p>
+            <p class="definition__source" id="definition-source"></p>
+          </div>
+        </div>
+
+        <img class="hero__art" src="assets/pond.svg" width="340" height="220"
+             alt="A pond full of native fish, and one newcomer fish trying to get in">
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 0h1440v18c-160 28-320 34-480 18S640 2 480 14 160 46 0 30z"/>
+    </svg>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <p id="file-notice" class="data-error" hidden>
+        This page loads its code and data from separate files, and browsers block that when
+        <code>index.html</code> is opened straight from the disk. Open the live site instead, or start a small
+        web server in this folder with <code>python -m http.server</code> and go to
+        <a href="http://localhost:8000">http://localhost:8000</a>.
+      </p>
+      <p id="data-error" class="data-error" role="alert" hidden></p>
+    </div>
+
+    <section class="section" aria-labelledby="answers-title">
+      <div class="wrap">
+        <h2 id="answers-title">Three studies, three answers</h2>
+        <p class="section__intro">Each card shows what a study looked at and what it found.</p>
+        <div class="cards" id="cards"></div>
+      </div>
+    </section>
+
+    <section class="section section--sky" aria-labelledby="zoom-title">
+      <div class="wrap">
+        <h2 id="zoom-title">From a fish tank to the whole world</h2>
+        <p class="section__intro">Each study looked at nature at a different size.</p>
+        <div id="zoom"></div>
+      </div>
+    </section>
+
+    <section class="section" id="compare" aria-labelledby="compare-title">
+      <div class="wrap">
+        <h2 id="compare-title">Compare them row by row</h2>
+        <p class="section__intro">Click any box to read the exact words and the page in the paper. The rows follow the H-O-C-E framework.</p>
+        <div id="showing" class="showing" hidden></div>
+        <div id="grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--sky" aria-labelledby="differences-title">
+      <div class="wrap">
+        <h2 id="differences-title">Differences</h2>
+        <p class="section__intro">Some differences are only about how things were measured. Others change the question itself.</p>
+        <div class="differences" id="differences"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="sources-title">
+      <div class="wrap">
+        <h2 id="sources-title">Where this comes from</h2>
+        <ol class="sources" id="sources"></ol>
+        <p id="sources-note"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap"><p id="footer-text"></p></div>
+  </footer>
+
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet__inner">
+      <button class="sheet__close" data-action="close-sheet" aria-label="Close details"></button>
+      <div id="sheet-body"></div>
+    </div>
+  </dialog>
+
+</body>
+</html>

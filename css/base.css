@@ -1,0 +1,110 @@
+/* Colours, fonts and the basics used everywhere: text, links, icons, buttons and answer badges. */
+
+:root {
+  --ink: #1b1d3a;
+  --ink-soft: #565a7a;
+  --line: #d7dcee;
+  --paper: #ffffff;
+  --sky: #eef6ff;
+  --pond: #1670d0;
+  --pond-light: #d8ecff;
+
+  --yes: #23a04a;
+  --yes-tint: #e3f6e9;
+  --unsure: #f5b301;
+  --unsure-tint: #fff4d1;
+  --no: #e03e4f;
+  --no-tint: #fde6e8;
+  --measure: #0e8f9b;
+  --measure-tint: #dcf4f5;
+  --meaning: #7a55e0;
+  --meaning-tint: #efe9ff;
+
+  --display: "Fredoka", "Trebuchet MS", sans-serif;
+  --body: "Lexend", "Segoe UI", system-ui, sans-serif;
+  --round: 18px;
+}
+
+/* ---- Base ---- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.6 var(--body);
+}
+
+h1, h2, h3, h4 { margin: 0; font-family: var(--display); font-weight: 600; line-height: 1.15; }
+p { margin: 0 0 0.75rem; }
+a { color: var(--pond); text-underline-offset: 0.2em; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--unsure); outline-offset: 3px; }
+
+.icon {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+mark.todo {
+  background: var(--unsure-tint);
+  color: #6b4e00;
+  border-bottom: 2px dashed var(--unsure);
+  padding: 0 0.2em;
+}
+
+.wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
+
+.section { padding: 3.5rem 0; }
+.section--sky { background: var(--sky); }
+.section h2 { font-size: clamp(1.75rem, 3.5vw, 2.25rem); }
+.section__intro { max-width: 46ch; margin-top: 0.5rem; font-size: 1.125rem; color: var(--ink-soft); }
+
+/* ---- Buttons ---- */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1.1rem;
+  background: var(--paper);
+  border: 2.5px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: var(--display);
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--ink);
+}
+.button:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); }
+.button:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.button--small { padding: 0.3rem 0.85rem; font-size: 0.9rem; }
+.button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+
+/* ---- Answers: Yes, Not sure, No ---- */
+.answer {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.85rem 0.3rem 0.5rem;
+  border: 2.5px solid var(--ink);
+  border-radius: 999px;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.1rem;
+  white-space: nowrap;
+}
+.answer .icon { stroke-width: 3; }
+.answer--yes { background: var(--yes); color: var(--paper); }
+.answer--unsure { background: var(--unsure); color: var(--ink); }
+.answer--no { background: var(--no); color: var(--paper); }
+.answer--small { padding: 0.1rem 0.6rem 0.1rem 0.35rem; border-width: 2px; font-size: 0.85rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .button { transition: transform 0.12s, box-shadow 0.12s, background-color 0.15s, border-color 0.15s; }
+}
