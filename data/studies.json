@@ -8,9 +8,8 @@
     "section and page: where the passage is; page is the printed page number.",
     "figure and table: for example 'Fig. 2' or 'Table 1'. Leave them empty if not needed.",
     "pdfPage: the page number inside the PDF file. The link then opens the PDF at that page.",
-    "textFragment: a few exact words from the online full text (htmlUrl). The link then highlights that passage.",
-    "htmlUrl inside a note: another web page for that note's highlight link, for example an abstract page when the full text is only a PDF.",
-    "url: a link of your own for this note. It replaces the automatic link.",
+    "textFragment: a few exact words from the PDF page (pdfPage) that appear only once in the paper. The Open the source button opens your copy of the PDF at that page and highlights them. Use plain words without quote marks.",
+    "url: a link of your own for this note. It replaces the Open the source link.",
     "Fields starting with _ are notes for you and are not shown."
   ],
   "meta": {
@@ -83,7 +82,6 @@
       "doi": "10.1051/kmae/2014018",
       "htmlUrl": "",
       "pdfUrl": "https://www.kmae-journal.org/articles/kmae/pdf/2014/03/kmae140013.pdf",
-      "pdfFile": "papers/gu2014.pdf",
       "notes": {
         "H": [
           {
@@ -96,8 +94,7 @@
             "table": "",
             "pdfPage": "1",
             "textFragment": "Theory predicts that communities that are more diverse",
-            "url": "",
-            "htmlUrl": "https://mukulsharma007.github.io/ecoAIRE/pdfjs/web/viewer.html?file=../../papers/gu2014.pdf#page=2&search=influence%20the%20invader&phrase=true"
+            "url": ""
           },
           {
             "label": "A wider meaning of resistance",
@@ -108,10 +105,8 @@
             "figure": "",
             "table": "",
             "pdfPage": "2",
-            "textFragment": "exploring whether differences in native diversity influence the invader’s biomass and growth will also test the theory of biotic resistance",
-            "url": "",
-            "htmlUrl": "https://www.kmae-journal.org/articles/kmae/abs/2014/03/kmae140013/kmae140013.html"
-
+            "textFragment": "exploring whether differences in native diversity influence the invader",
+            "url": ""
           },
           {
             "label": "Which stage of invasion",
@@ -122,7 +117,7 @@
             "figure": "",
             "table": "",
             "pdfPage": "3",
-            "textFragment": "",
+            "textFragment": "how native communities affect Nile tilapia populations that have been established",
             "url": ""
           }
         ],
@@ -136,7 +131,7 @@
             "figure": "",
             "table": "",
             "pdfPage": "4",
-            "textFragment": "",
+            "textFragment": "Fishes were then identified and the number of species quantified",
             "url": ""
           },
           {
@@ -148,7 +143,7 @@
             "figure": "",
             "table": "",
             "pdfPage": "4",
-            "textFragment": "",
+            "textFragment": "were used as a proxy of Nile tilapia biomass",
             "url": ""
           },
           {
@@ -160,7 +155,7 @@
             "figure": "",
             "table": "",
             "pdfPage": "4",
-            "textFragment": "",
+            "textFragment": "Seven mesocosms (450 L) were used in this experiment",
             "url": ""
           }
         ],
@@ -174,7 +169,7 @@
             "figure": "Figure 1, map of the sites (p. 3)",
             "table": "",
             "pdfPage": "3",
-            "textFragment": "",
+            "textFragment": "our survey was carried out at five sites along the Pearl River",
             "url": ""
           },
           {
@@ -186,7 +181,7 @@
             "figure": "",
             "table": "",
             "pdfPage": "9",
-            "textFragment": "",
+            "textFragment": "experiments in mesocosms on small spatial scales and field surveys on large spatial scales",
             "url": ""
           },
           {
@@ -198,7 +193,7 @@
             "figure": "",
             "table": "",
             "pdfPage": "8",
-            "textFragment": "",
+            "textFragment": "all sampling points in this study were from freshwater ecosystems",
             "url": ""
           }
         ],
@@ -212,7 +207,7 @@
             "figure": "Figures 3–5 (pp. 6–7)",
             "table": "",
             "pdfPage": "6",
-            "textFragment": "",
+            "textFragment": "The weight ratio of Nile tilapia in each survey was significantly and negatively related",
             "url": ""
           },
           {
@@ -224,7 +219,7 @@
             "figure": "Figure 6 (p. 8)",
             "table": "",
             "pdfPage": "6",
-            "textFragment": "",
+            "textFragment": "Species richness had significant negative effects on the growth of Nile tilapia",
             "url": ""
           },
           {
@@ -236,7 +231,7 @@
             "figure": "",
             "table": "",
             "pdfPage": "9",
-            "textFragment": "",
+            "textFragment": "hypothesis because the biomass of Nile tilapia was reduced by the diversity of native species",
             "url": ""
           },
           {
@@ -248,7 +243,7 @@
             "figure": "Figure 2 (p. 5) and Figure 3 (p. 6)",
             "table": "",
             "pdfPage": "6",
-            "textFragment": "",
+            "textFragment": "Fish species numbers in Meihua, Huazhou, Shaoguan, Huizhou and Zhaoqing",
             "url": ""
           },
           {
@@ -260,7 +255,7 @@
             "figure": "",
             "table": "",
             "pdfPage": "9",
-            "textFragment": "",
+            "textFragment": "these data are useful for explaining the relationship between species richness and Nile tilapia biomass",
             "url": ""
           }
         ]
@@ -556,7 +551,7 @@
             "figure": "",
             "table": "",
             "pdfPage": "5",
-            "textFragment": "",
+            "textFragment": "biotic resistance hypothesis",
             "url": ""
           },
           {
