@@ -71,7 +71,6 @@ export function studySheetView(study, data) {
     <ul class="opinions">
       <li><strong>Hi Knowledge experts</strong>${formatText(study.opinions.experts)}</li>
       <li><strong>The authors</strong>${formatText(study.opinions.authors)}</li>
-      <li><strong>My reading</strong>${formatText(study.opinions.mine)}</li>
     </ul>
 
     <h3>In the expert Excel sheet</h3>

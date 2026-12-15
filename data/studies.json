@@ -15,7 +15,7 @@
   ],
   "meta": {
     "author": "Mukul Sharma",
-    "repoUrl": "TODO: https://github.com/<username>/<repo-name>"
+    "repoUrl": "https://github.com/mukulsharma007/ecoAIRE"
   },
   "hypothesis": {
     "name": "Biotic resistance hypothesis",
@@ -73,14 +73,13 @@
       },
       "opinions": {
         "experts": "Supported",
-        "authors": "Supports it: biodiversity is “an important defense against the invasion of Nile tilapia” (Abstract, p. 1).",
-        "mine": "TODO: your reading – supports, contradicts or neutral, and why"
+        "authors": "Supports it: biodiversity is “an important defense against the invasion of Nile tilapia” (Abstract, p. 1)."
       },
       "excel": {
         "row": 71,
         "coding": "Number of native species; biomass of exotic species; experimental, in the lab and the field"
       },
-      "citation": "Gu, D.E., Luo, D., Xu, M., Ma, G.M., Mu, X.D., Luo, J.R. & Hu, Y.C. (2014). Species diversity defends against the invasion of Nile tilapia (Oreochromis niloticus). Knowledge and Management of Aquatic Ecosystems, 414, 07.",
+      "citation": "Gu, D.E., Luo, D., Xu, M., Ma, G.M., Mu, X.D., Luo, J.R. & Hu, Y.C. (2014). Species diversity defends against the invasion of Nile tilapia (Oreochromis niloticus). Journal: Knowledge and Management of Aquatic Ecosystems, 414.",
       "doi": "10.1051/kmae/2014018",
       "htmlUrl": "",
       "pdfUrl": "https://www.kmae-journal.org/articles/kmae/pdf/2014/03/kmae140013.pdf",
@@ -108,8 +107,10 @@
             "figure": "",
             "table": "",
             "pdfPage": "2",
-            "textFragment": "",
-            "url": ""
+            "textFragment": "exploring whether differences in native diversity influence the invader’s biomass and growth will also test the theory of biotic resistance",
+            "url": "",
+            "htmlUrl": "https://www.kmae-journal.org/articles/kmae/abs/2014/03/kmae140013/kmae140013.html"
+
           },
           {
             "label": "Which stage of invasion",
@@ -291,8 +292,7 @@
       },
       "opinions": {
         "experts": "Undecided",
-        "authors": "Leans towards invader impact: the grass’s high biomass is the main suspect, but “biotic resistance by native communities could also be an explanation” (p. 207).",
-        "mine": "TODO: your reading – supports, contradicts or neutral, and why"
+        "authors": "Leans towards invader impact: the grass’s high biomass is the main suspect, but “biotic resistance by native communities could also be an explanation” (p. 207)."
       },
       "excel": {
         "row": 63,
@@ -496,8 +496,7 @@
       },
       "opinions": {
         "experts": "Questioned",
-        "authors": "No support: their results “do not provide support for either the ‘biotic acceptance’ or the ‘biotic resistance’ hypothesis” (Abstract, p. 404).",
-        "mine": "TODO: your reading – supports, contradicts or neutral, and why"
+        "authors": "No support: their results “do not provide support for either the ‘biotic acceptance’ or the ‘biotic resistance’ hypothesis” (Abstract, p. 404)."
       },
       "excel": {
         "row": 95,

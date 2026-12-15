@@ -1,7 +1,7 @@
 // Starts the page: loads the data, draws every section and reacts to clicks.
 
 import { state, loadData, findStudy, findDifference } from './data.js';
-import { escapeHtml, formatText, isFilled, countTodos } from './text.js';
+import { escapeHtml, formatText, isFilled} from './text.js';
 import { cardView, zoomView, gridView, differencesView, sourcesView } from './views.js';
 import { partSheetView, studySheetView, openSheet, closeSheet, setUpSheet } from './sheet.js';
 
@@ -12,10 +12,7 @@ function setHtml(selector, html) {
 function renderPage() {
   const data = state.data;
 
-  const todoCount = countTodos(data);
-  const todoPill = document.querySelector('#todo-count');
-  todoPill.hidden = todoCount === 0;
-  todoPill.textContent = `${todoCount} TODO${todoCount === 1 ? '' : 's'} left`;
+  
 
   setHtml('#definition', `“${formatText(data.hypothesis.definition)}”`);
   setHtml('#definition-source', `${formatText(data.hypothesis.name)}, as defined by the
