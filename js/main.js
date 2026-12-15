@@ -8,12 +8,8 @@ import { partSheetView, studySheetView, openSheet, closeSheet, setUpSheet } from
 function setHtml(selector, html) {
   document.querySelector(selector).innerHTML = html;
 }
-
 function renderPage() {
-  const data = state.data;
-
-  
-
+  const data = state.data;  
   setHtml('#definition', `“${formatText(data.hypothesis.definition)}”`);
   setHtml('#definition-source', `${formatText(data.hypothesis.name)}, as defined by the
     <a href="${escapeHtml(data.hypothesis.networkUrl)}" target="_blank" rel="noopener">Hi Knowledge network</a>`);
@@ -33,10 +29,6 @@ function renderPage() {
     : formatText(data.meta.repoUrl);
   setHtml('#footer-text', `Made by ${formatText(data.meta.author)} for the EcoAIRE screening task. Code and README: ${repo}`);
 }
-
-
-// ---- Highlighting a difference in the grid ---------------------------------
-
 // Colours the grid boxes that belong to the highlighted difference.
 function markCells() {
   const difference = findDifference(state.activeDifference);
@@ -77,10 +69,6 @@ function scrollToSection(selector) {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.querySelector(selector).scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
 }
-
-
-// ---- Clicks ------------------------------------------------------------------
-
 // Every clickable element names its action in data-action.
 const actions = {
   'show-part': (button) => openSheet(partSheetView(findStudy(button.dataset.study), button.dataset.part)),
@@ -95,10 +83,6 @@ function handleClick(event) {
   const action = button && actions[button.dataset.action];
   if (action && state.data) action(button);
 }
-
-
-// ---- Start -------------------------------------------------------------------
-
 function showDataError(error) {
   const hint = error instanceof SyntaxError
     ? 'Check data/studies.json for a missing comma, a comma after the last item or a missing quote mark.'
