@@ -1,6 +1,6 @@
 /* The parts that show the studies: cards, the scale from tank to world, the comparison grid and the differences. */
 
-/* ---- Study cards ---- */
+/* Study cards*/
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.75rem; margin-top: 2rem; }
 .card {
   display: flex;
@@ -187,8 +187,6 @@
 @media (prefers-reduced-motion: no-preference) {
   .cell, .difference { transition: transform 0.12s, box-shadow 0.12s, background-color 0.15s, border-color 0.15s; }
 }
-
-/* ---- Small screens ---- */
 @media (max-width: 52rem) {
   .differences { grid-template-columns: 1fr; }
 

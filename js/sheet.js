@@ -1,11 +1,9 @@
 // The details panel: what one study says for one part of H-O-C-E,
 // or an overview of the study with its citation, links and the three opinions.
-
 import { PARTS } from './config.js';
 import { icon } from './icons.js';
 import { linksToSource, describeLocation } from './sources.js';
 import { escapeHtml, formatText, isFilled } from './text.js';
-
 function sheetElement() {
   return document.querySelector('#sheet');
 }
@@ -53,7 +51,6 @@ export function partSheetView(study, part) {
 export function studySheetView(study, data) {
   const links = [
     `<a class="button button--small" href="https://doi.org/${escapeHtml(study.doi)}" target="_blank" rel="noopener">DOI</a>`,
-    isFilled(study.htmlUrl) ? `<a class="button button--small" href="${escapeHtml(study.htmlUrl)}" target="_blank" rel="noopener">Full text</a>` : '',
     isFilled(study.pdfUrl) ? `<a class="button button--small" href="${escapeHtml(study.pdfUrl)}" target="_blank" rel="noopener">PDF</a>` : '',
   ];
   return `
@@ -67,7 +64,7 @@ export function studySheetView(study, data) {
     <p class="citation">${formatText(study.citation)}</p>
     <div class="links">${links.filter(Boolean).join('')}</div>
 
-    <h3>Three opinions on the evidence</h3>
+    <h3>Two opinions on the evidence</h3>
     <ul class="opinions">
       <li><strong>Hi Knowledge experts</strong>${formatText(study.opinions.experts)}</li>
       <li><strong>The authors</strong>${formatText(study.opinions.authors)}</li>

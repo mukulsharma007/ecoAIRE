@@ -7,26 +7,15 @@ export function escapeHtml(value) {
 
 // Escapes a text and marks everything from the first TODO onwards.
 export function formatText(value) {
-  const str = String(value ?? '');
-  const todoAt = str.indexOf('TODO');
-  if (todoAt === -1) return escapeHtml(str);
-  return escapeHtml(str.slice(0, todoAt)) + `<mark class="todo">${escapeHtml(str.slice(todoAt))}</mark>`;
+  
+  return escapeHtml(value);
 }
 
 // True when a field has real content: not empty and not a TODO.
 export function isFilled(value) {
-  const str = String(value ?? '').trim();
-  return str !== '' && !str.includes('TODO');
+  return String(value ?? '').trim() !== '';
+
 }
 
-// Counts the texts that still contain TODO. Keys starting with _ are notes for the editor and are skipped.
-export function countTodos(value) {
-  if (typeof value === 'string') return value.includes('TODO') ? 1 : 0;
-  if (Array.isArray(value)) return value.reduce((sum, item) => sum + countTodos(item), 0);
-  if (value && typeof value === 'object') {
-    return Object.entries(value)
-      .filter(([key]) => !key.startsWith('_'))
-      .reduce((sum, [, item]) => sum + countTodos(item), 0);
-  }
-  return 0;
-}
+
+

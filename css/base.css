@@ -25,7 +25,7 @@
   --round: 18px;
 }
 
-/* ---- Base ---- */
+/*Base*/
 *, *::before, *::after { box-sizing: border-box; }
 
 body {
@@ -66,7 +66,7 @@ mark.todo {
 .section h2 { font-size: clamp(1.75rem, 3.5vw, 2.25rem); }
 .section__intro { max-width: 46ch; margin-top: 0.5rem; font-size: 1.125rem; color: var(--ink-soft); }
 
-/* ---- Buttons ---- */
+/*Buttons*/
 .button {
   display: inline-flex;
   align-items: center;
@@ -86,7 +86,7 @@ mark.todo {
 .button--small { padding: 0.3rem 0.85rem; font-size: 0.9rem; }
 .button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 
-/* ---- Answers: Yes, Not sure, No ---- */
+/*Answers*/
 .answer {
   display: inline-flex;
   align-items: center;
