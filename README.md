@@ -4,10 +4,9 @@
 
 **Live app: https://mukulsharma007.github.io/ecoAIRE/**
 
-An interactive comparison of three freshwater studies that test the biotic resistance hypothesis, built around one simple question: **Do many species keep newcomers out?** I made it for the EcoAIRE candidate screening task at TIB (Ref. 44/2026).
+An interactive comparison of three freshwater studies that test the biotic resistance hypothesis which sugeest that the ecosystems with higher biodiversity are more resistant to non-native species than ecosystems with lower biodiversity. I made it for the EcoAIRE candidate screening task at TIB (Ref. 44/2026).
 
-The idea behind the page is simple: you should be able to see at a glance how the three studies differ, and every short statement should take you to the exact place in the paper where it comes from.
-
+You can compare the three studies side by side, see why their answers differ, and jump from every statement to the exact passage in the paper.
 ## A walk through the page
 
 The screenshots below follow the page from top to bottom, in the order a visitor sees it.
@@ -44,15 +43,9 @@ Every note has an **Open the source** button. It opens the paper in PDF.js on th
 
 ### 6. Differences
 
-The last part explains why the studies don't agree. The differences are sorted into two groups. "Different ruler" means the studies ask the same question but measure it in another way. "Different idea" means the question itself is not the same. **Show me** marks the boxes in the grid that a difference is about. At the bottom of the page, "Where this comes from" lists the three papers with their DOIs.
+The three studies reach three different answers: Yes, Not sure and No. This part explains why. The differences are sorted into two groups. "Different ruler" means the studies ask the same question but measure it in another way, for example counting species in a tank, in a stream patch or in a whole river basin. "Different idea" means the question itself is not the same, for example whether "resistance" means that an invader grows less or that it never settles at all. 
 
 ![Differences in measurement and in meaning](screenshots/differences.png)
-
-### 7. On a phone
-
-The page also works on small screens. The cards sit one below the other, and the scale and the grid rearrange themselves to fit the narrow screen, so nothing needs zooming.
-
-<img src="screenshots/phone.png" alt="The page on a phone" width="280">
 
 ## The hypothesis
 
@@ -78,7 +71,7 @@ The row numbers refer to the sheet "Relevant papers" in the [expert-annotated Ex
 
 ## Methodology
 
-**Choosing the hypothesis.** I picked biotic resistance because the idea is easy to explain, the expert sheet lists many freshwater studies on it, and there is a real open question about it: small-scale studies often support it, while large-scale studies often do not.
+**Choosing the hypothesis.** Many hypotheses in the Hi Knowledge network are about the invader itself, for example that it left its natural enemies behind or arrived in large numbers. Biotic resistance looks at it from the other side: does the community that is already there keep the newcomer out? I liked that it is an old and intuitive idea, going back to Charles Elton in 1958, and yet still not settled. Small experiments often find it, while studies of whole regions often don't. While reading, I also noticed that studies use the same words for quite different things. "Diversity" can be a species count in a tank or in a whole river basin, and "resistance" can mean that an invader never gets established or only that it grows more slowly. That made it a good fit for a task about how one hypothesis is interpreted and tested in different ways.
 
 **Choosing the studies.** The "Relevant papers" sheet of the expert Excel file lists 154 papers, and 19 of them are marked as freshwater studies. From these I chose three that differ as much as possible: a tank experiment combined with fishery surveys (Gu et al. 2014), a comparison of stream patches with and without an invasive grass (Fernandes et al. 2013), and a global analysis of river basins (Leprieur et al. 2008). They also received three different expert ratings: supported, undecided and questioned.
 
@@ -88,8 +81,7 @@ The row numbers refer to the sheet "Relevant papers" in the [expert-annotated Ex
 
 **Measurement or meaning.** I sorted the differences with one rule. If two studies ask the same question but measure it in another way, it is a difference in measurement, for example counting species in a fishery catch versus in a whole river basin. If the question itself changes, it is a difference in meaning. Three examples: whether high diversity is the cause or the result of fewer invaders; whether "resistance" means that an invader grows less or that it never gets established; and whether the effect is looked for in a tank or across the world.
 
-**Checking the numbers.** I compared numbers in the text with the figures and tables. In Gu et al. (2014), the species numbers of the five sites are listed in the Results (p. 6) in the reverse order from Figure 3, and only the order in the figure fits the negative trend that the paper reports. The app shows this as a note under Evidence.
-
+**Checking the numbers.** I compared the reported numbers with the figures in Gu et al. (2014) and found a possible inconsistency. The Results section lists the species counts for the five locations as 59, 51, 48, 32 and 25, respectively. However, this assignment appears inconsistent with the negative relationship shown in Figure 3. Reversing the site assignments would fit the reported trend, but the original site-level data are needed to confirm the correct values.
 **Limits.** Three studies cannot cover the whole debate. Short texts always simplify, and the sorting into measurement and meaning is my own reading. The expert ratings are taken from the Hi Knowledge sheet as they are.
 
 ## Extracted material
@@ -141,10 +133,10 @@ js/
   config.js         answers, H-O-C-E parts, grid rows and kinds of difference
   file-notice.js    the note shown when index.html is opened as a file
 data/
-  studies.json      everything extracted from the three papers
-papers/             the three papers, opened by PDF.js
+  studies.json      information extracted from the three papers
+papers/             the three selected papers
 pdfjs/              Mozilla PDF.js 6.5.438
-screenshots/        the images in this README
+screenshots/        the screenshots in the readme
 ```
 
 ## Design
@@ -153,19 +145,14 @@ I wanted the page to be readable for anyone, not only for ecologists. Each study
 
 ## Use of AI tools
 
-I used Claude (Anthropic) as an assistant throughout this task:
+I used co-pilot as an assistant throughout this task and for code review i use codex:
 
-- It helped me understand the task, go through the expert Excel sheet and shortlist the freshwater studies.
-- It drafted the code of the page (layout, styles, icons, drawing, interactions and file structure) and the format of `data/studies.json`. I reviewed and changed parts of the code and set up the site on GitHub Pages.
-- It read the three PDFs and drafted the H-O-C-E notes: summaries, quotes, page numbers and figure and table references, as well as the short comparison texts and the differences. It checked every quote against the text of the PDFs with a script and tested that each "Open the source" link highlights the right passage.
-- It noticed that the species numbers in the text of Gu et al. (2014) don't match Figure 3, and checked this against the paper's own catch data.
-- It helped me write this README.
-
-I chose the hypothesis and the three studies, added PDF.js and the papers to the site, edited the texts and code, and read the papers to check the notes.
+- It helped me understand the task more clearly, and provided me a overall project plan.
+- It drafted the skeleton code of the page (layout, styles, navigations and file structure) and the format of `data/studies.json`.
 
 ## Credits
 
 - PDF.js by Mozilla is used under the Apache License 2.0; its licence is in `pdfjs/LICENSE`.
 - The three papers are free to read online. The copies in `papers/` are only there so that the viewer can open them, and the copyright stays with the authors and publishers. Leprieur et al. (2008) is published under the Creative Commons Attribution License.
 - The hypothesis, its definition and the expert ratings come from the Hi Knowledge network.
-- Fredoka and Lexend are published under the SIL Open Font License.
+- Fredoka and Lexend (Fonts) are published under the SIL Open Font License.
