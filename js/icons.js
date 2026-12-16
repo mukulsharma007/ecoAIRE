@@ -1,5 +1,3 @@
-// Simple line icons, drawn on a 24 × 24 grid. They take the colour of the text around them.
-
 const ICONS = {
   fish: '<path d="M2 12c3-5.5 10-6 14-2l5-3v10l-5-3c-4 4-11 3.5-14-2z"/><circle cx="7" cy="11.2" r="1" fill="currentColor" stroke="none"/>',
   plant: '<path d="M12 21v-9"/><path d="M12 14c-4 0-7-3-7-7 4 0 7 3 7 7z"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/>',

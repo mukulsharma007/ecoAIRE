@@ -1,5 +1,3 @@
-// The details panel: what one study says for one part of H-O-C-E,
-// or an overview of the study with its citation, links and the three opinions.
 import { PARTS } from './config.js';
 import { icon } from './icons.js';
 import { linksToSource, describeLocation } from './sources.js';
@@ -89,8 +87,6 @@ export function closeSheet() {
   sheetElement().close();
 }
 
-// Draws the close button and lets a click on the dark area outside the panel close it.
-// Esc closes it too: that is built into <dialog>.
 export function setUpSheet() {
   document.querySelector('.sheet__close').innerHTML = icon('cross');
   sheetElement().addEventListener('click', (event) => {

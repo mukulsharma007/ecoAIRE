@@ -1,6 +1,3 @@
-/* The details panel that slides in from the right: notes, quotes, locations and links. */
-
-/*Details sheet*/
 .sheet {
   width: min(34rem, 100vw);
   max-width: 100vw;
