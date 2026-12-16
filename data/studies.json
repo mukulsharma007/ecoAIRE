@@ -1,18 +1,5 @@
 {
-  "_howToEdit": [
-    "This file holds everything taken from the three papers. It is JSON: keep the double quotes, put commas between items and no comma after the last item. Use ‘ ’ or “ ” inside a text instead of straight double quotes.",
-    "Every TODO is highlighted on the page and counted at the top.",
-    "All three studies are filled in from the full papers. Every quote was checked against the text of the cited PDF page with scripts/check_quotes.py.",
-    "compare: the short texts shown in the comparison grid. Keep them under ten words.",
-    "notes: the details behind each box, with a quote and where it is in the paper.",
-    "section and page: where the passage is; page is the printed page number.",
-    "figure and table: for example 'Fig. 2' or 'Table 1'. Leave them empty if not needed.",
-    "pdfPage: the page number inside the PDF file. The link then opens the PDF at that page.",
-    "pdfFile: the study's PDF on this site, for example papers/gu2014.pdf. The Open the source buttons open it and highlight the textFragment.",
-    "textFragment: a few exact words from the PDF page (pdfPage) that appear only once in the paper. The Open the source button opens your copy of the PDF at that page and highlights them. Use plain words without quote marks.",
-    "url: a link of your own for this note. It replaces the Open the source link.",
-    "Fields starting with _ are notes for you and are not shown."
-  ],
+  
   "meta": {
     "author": "Mukul Sharma",
     "repoUrl": "https://github.com/mukulsharma007/ecoAIRE"
