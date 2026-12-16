@@ -1,6 +1,3 @@
-// Fixed settings: the three answers, the four parts of H-O-C-E,
-// the rows of the comparison grid and the two kinds of difference.
-
 export const ANSWERS = {
   yes: { label: 'Yes', icon: 'check' },
   unsure: { label: 'Not sure', icon: 'question' },
@@ -14,8 +11,6 @@ export const PARTS = {
   E: { name: 'Evidence', question: 'Does the evidence support or contradict the hypothesis, or is it neutral?' },
 };
 
-// Rows of the comparison grid, each belonging to one part of H-O-C-E.
-// "key" is the field in each study's "compare" object in data/studies.json.
 export const ROWS = [
   { key: 'question', part: 'H', label: 'What did they ask?' },
   { key: 'method', part: 'O', label: 'How did they test it?' },

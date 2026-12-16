@@ -1,5 +1,3 @@
-// Starts the page: loads the data, draws every section and reacts to clicks.
-
 import { state, loadData, findStudy, findDifference } from './data.js';
 import { escapeHtml, formatText, isFilled} from './text.js';
 import { cardView, zoomView, gridView, differencesView, sourcesView } from './views.js';

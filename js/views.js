@@ -1,6 +1,3 @@
-// HTML for the sections of the page: study cards, the scale, the comparison grid,
-// the differences and the list of sources. Each function returns a piece of HTML.
-
 import { ANSWERS, PARTS, ROWS, DIFFERENCE_TYPES } from './config.js';
 import { findStudy } from './data.js';
 import { icon } from './icons.js';

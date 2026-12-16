@@ -1,6 +1,3 @@
-/* The parts that show the studies: cards, the scale from tank to world, the comparison grid and the differences. */
-
-/* Study cards*/
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.75rem; margin-top: 2rem; }
 .card {
   display: flex;
@@ -93,8 +90,6 @@
 .zoom__band--yes { background: var(--yes); color: var(--paper); }
 .zoom__band--unsure { background: var(--unsure); color: var(--ink); }
 .zoom__band--no { background: var(--no); color: var(--paper); }
-
-/* ---- Comparison grid ---- */
 .grid {
   display: grid;
   grid-template-columns: 15rem repeat(var(--studies), minmax(0, 1fr));
@@ -131,7 +126,6 @@
 .cell:hover { border-color: var(--ink); }
 .cell.is-measurement { background: var(--measure-tint); border: 2.5px dashed var(--measure); }
 .cell.is-meaning { background: var(--meaning-tint); border: 2.5px solid var(--meaning); }
-
 .showing {
   display: flex;
   flex-wrap: wrap;
@@ -145,8 +139,6 @@
 .showing p { margin: 0; }
 .showing--measurement { background: var(--measure-tint); }
 .showing--meaning { background: var(--meaning-tint); }
-
-/* ---- Differences ---- */
 .differences { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; margin-top: 2rem; }
 .differences__group--measurement { --colour: var(--measure); --tint: var(--measure-tint); }
 .differences__group--meaning { --colour: var(--meaning); --tint: var(--meaning-tint); }
@@ -183,7 +175,6 @@
   font-size: 0.85rem;
 }
 .chip .icon { color: var(--pond); }
-
 @media (prefers-reduced-motion: no-preference) {
   .cell, .difference { transition: transform 0.12s, box-shadow 0.12s, background-color 0.15s, border-color 0.15s; }
 }
@@ -195,7 +186,6 @@
   .grid__label { grid-column: 1 / -1; margin-top: 0.75rem; }
   .grid__study { flex-direction: column; align-items: flex-start; gap: 0.25rem; font-size: 0.95rem; }
   .cell { padding: 0.6rem; font-size: 0.875rem; }
-
   .zoom { grid-template-columns: repeat(var(--levels), minmax(0, 1fr)); padding: 1rem 0.75rem; }
   .zoom__corner { display: none; }
   .zoom__level .icon { width: 2.4rem; height: 2.4rem; padding: 0.45rem; }
